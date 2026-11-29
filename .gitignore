@@ -1,0 +1,5 @@
+logs/
+data/*.sqlite3
+output/
+media/
+config/settings.local.yml

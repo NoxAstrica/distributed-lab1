@@ -1,0 +1,45 @@
+source:
+  url: "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html"
+  max_pages: 2
+  delay: 1
+  timeout: 15
+  user_agent: "StudyProject/1.0 (university lab)"
+
+threads: 3
+media_dir: "media"
+
+selectors:
+  product_link: "article.product_pod h3 a"
+  next_page: "li.next a"
+  name: "div.product_main h1"
+  price: "div.product_main p.price_color"
+  description: "#product_description + p"
+  image: "#product_gallery img"
+  category: "ul.breadcrumb li:nth-child(3) a"
+  rating: "div.product_main p.star-rating"
+  availability: "div.product_main p.availability"
+
+application:
+  name: web_data_collector
+  log_level: info
+
+database:
+  adapter: sqlite
+  path: "data/books.sqlite3"
+  mongodb:
+    uri: "mongodb://localhost:27017"
+    database: "books_scraper"
+
+output:
+  dir: "output"
+
+run:
+  methods:
+    - run_website_parser
+    - run_save_to_sqlite
+    - run_save_to_json
+    - run_save_to_csv
+    - run_save_to_yaml
+    - run_save_to_mongodb
+  archive: true
+  archive_name: "results.zip"

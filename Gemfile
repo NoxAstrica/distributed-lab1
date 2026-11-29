@@ -1,0 +1,13 @@
+source "https://rubygems.org"
+
+gem "mechanize"
+gem "nokogiri"
+gem "sqlite3"
+gem "logger"
+gem "rake"
+gem "minitest"
+gem "faker"
+gem "csv"
+gem "mongo"
+gem "bigdecimal"
+gem "rubyzip"
