@@ -1,7 +1,7 @@
 require "faker"
 require_relative "logger_manager"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   class Item
     include Comparable
 

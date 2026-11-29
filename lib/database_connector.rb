@@ -5,7 +5,7 @@ require_relative "item"
 require_relative "item_collection"
 require_relative "logger_manager"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   class DatabaseError < StandardError; end
   class UnsupportedDatabaseError < DatabaseError; end
 

@@ -1,9 +1,9 @@
 require "yaml"
 require_relative "../lib/simple_website_parser"
 require_relative "../lib/configurator"
-include MyApplicationSurname
+include MyApplicationMelnychuk
 
-config = MyApplicationSurname::Configurator.load
+config = MyApplicationMelnychuk::Configurator.load
 
 puts "Real run"
 parser = SimpleWebsiteParser.new(config)

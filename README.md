@@ -160,5 +160,3 @@ Duration:       42.4 s
 ## Git
 
 Код зберігається в Git. У `.gitignore` додано: `logs/`, `data/*.sqlite3`, `output/`, `media/`, `config/settings.local.yml`.
-
-Репозиторій: `<посилання на репозиторій>`

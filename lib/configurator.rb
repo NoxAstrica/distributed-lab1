@@ -1,7 +1,7 @@
 require "yaml"
 require_relative "logger_manager"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   class ConfigError < StandardError; end
 
   class Configurator

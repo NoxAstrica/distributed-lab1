@@ -1,5 +1,5 @@
 require_relative "../lib/engine"
-include MyApplicationSurname
+include MyApplicationMelnychuk
 
 $passed = 0
 $failed = 0

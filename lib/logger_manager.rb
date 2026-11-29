@@ -1,7 +1,7 @@
 require "logger" 
 require "fileutils"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   class LoggerManager
     LOG_PATH = File.expand_path("../logs/app.log", __dir__)
 

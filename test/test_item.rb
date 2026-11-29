@@ -1,6 +1,6 @@
 require_relative "../lib/item"
 
-include MyApplicationSurname
+include MyApplicationMelnychuk
 
 item = Item.new(name: "Dune", price: 150) do |i|
   i.category = "Sci-Fi"

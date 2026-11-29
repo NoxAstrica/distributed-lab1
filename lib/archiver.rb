@@ -2,7 +2,7 @@ require "zip"
 require "fileutils"
 require_relative "logger_manager"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   class Archiver
     ROOT = File.expand_path("..", __dir__)
 

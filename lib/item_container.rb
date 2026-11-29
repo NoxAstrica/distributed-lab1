@@ -1,7 +1,7 @@
 require_relative "item"
 require_relative "logger_manager"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   module ItemContainer
     VERSION = "1.0.0"
 

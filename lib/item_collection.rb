@@ -6,7 +6,7 @@ require_relative "item"
 require_relative "item_container"
 require_relative "logger_manager"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   class ItemCollection
     include Enumerable
     include ItemContainer

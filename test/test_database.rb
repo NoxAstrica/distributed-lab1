@@ -1,5 +1,5 @@
 require_relative "../lib/database_connector"
-include MyApplicationSurname
+include MyApplicationMelnychuk
 
 $passed = 0
 $failed = 0

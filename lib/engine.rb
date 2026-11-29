@@ -5,7 +5,7 @@ require_relative "item_collection"
 require_relative "database_connector"
 require_relative "archiver"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   class Engine
     ROOT = File.expand_path("..", __dir__)
 

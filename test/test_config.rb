@@ -1,5 +1,5 @@
 require_relative "../lib/configurator"
-include MyApplicationSurname
+include MyApplicationMelnychuk
 
 config = Configurator.load
 puts "Loaded OK: #{config.dig('application', 'name')}, #{config['threads']} threads"

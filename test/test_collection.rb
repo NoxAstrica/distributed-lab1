@@ -1,6 +1,6 @@
 require_relative "../lib/item_collection"
 require "tmpdir"
-include MyApplicationSurname
+include MyApplicationMelnychuk
 
 $passed = 0
 $failed = 0

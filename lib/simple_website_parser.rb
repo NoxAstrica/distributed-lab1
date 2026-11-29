@@ -5,7 +5,7 @@ require_relative "item"
 require_relative "item_collection"
 require_relative "logger_manager"
 
-module MyApplicationSurname
+module MyApplicationMelnychuk
   class SimpleWebsiteParser
     ROOT = File.expand_path("..", __dir__)
     RATING_WORDS = { "One" => 1, "Two" => 2, "Three" => 3, "Four" => 4, "Five" => 5 }.freeze
